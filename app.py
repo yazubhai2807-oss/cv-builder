@@ -14,9 +14,9 @@ st.caption("Create an industry-focused, ATS-friendly CV in a maximum of two page
 # Prefer Streamlit Secrets in deployment; environment variables also work locally.
 def get_api_key():
     try:
-        return st.secrets["GROQ_API_KEY"]
+        return st.secrets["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"]
     except Exception:
-        return os.getenv("GROQ_API_KEY", "")
+        return os.getenv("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", "")
 
 api_key = get_api_key()
 
