@@ -111,7 +111,7 @@ Achievements/volunteering: {achievements}
             with st.spinner("Building your tailored CV..."):
                 client = Groq(api_key=api_key.strip())
                 response = client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
+                    model="openai/gpt-oss-120b",
                     messages=[
                         {"role": "system", "content": "You write accurate, concise, professional, ATS-friendly CVs."},
                         {"role": "user", "content": prompt},
